@@ -11,7 +11,7 @@ class Ctx < Formula
   on_macos do
     on_arm do
       url "https://github.com/vladisov/ctx/releases/download/v#{version}/ctx-aarch64-apple-darwin.tar.gz"
-      sha256 "d268e6685f75df3162e9bae01f37e1c68af807b1616495a7573e354197dad490"
+      sha256 "83c38f3851158525687b374332f8d25a1de2c28f38708b6eafa71d9c3b5ddb9d"
 
       def install
         bin.install "ctx"
